@@ -21,8 +21,12 @@ kubectl delete pod -l app=spring-demo   # test de persistance
 
 > **Remarque :** Aucun cluster Kubernetes actif n'était configuré sur ce poste lors de la génération. Les tests de binding PV/PVC, de persistance MySQL et l'exercice final nécessitent un cluster actif.
 
+**Figure 02 — Audit structurel complet des manifestes Kubernetes (PyYAML).**
+
+![Audit manifestes K8s](captures/02-audit-manifestes.png)
+
 ## Captures GitHub réelles
 
 **Page principale du dépôt GitHub.**
 
-![Dépôt GitHub](captures/02-github-repo.png)
+![Dépôt GitHub](captures/03-github-repo.png)
