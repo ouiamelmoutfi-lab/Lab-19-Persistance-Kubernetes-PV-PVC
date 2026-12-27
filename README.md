@@ -43,3 +43,7 @@ Réalisation complète et réelle du Lab 19 sur le cluster **Kubernetes `docker-
 **Figure 09 — Page principale du dépôt GitHub.**
 
 ![Dépôt GitHub Lab 19](captures/09-github-repo.png)
+
+**Figure 10 — Vérification HTTP de la page persistante après suppression et recréation du Pod (`http://localhost:8094/`).**
+
+![HTTP persistance PVC](captures/10-http-persistance-check.png)
