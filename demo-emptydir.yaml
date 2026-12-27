@@ -5,7 +5,8 @@ metadata:
 spec:
   containers:
   - name: app
-    image: nginx
+    image: nginx:latest
+    imagePullPolicy: IfNotPresent
     volumeMounts:
     - name: cache
       mountPath: /usr/share/nginx/html
